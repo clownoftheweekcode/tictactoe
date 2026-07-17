@@ -9,6 +9,7 @@ let possWins = [
     [1,5,9], [3,5,7] // diagonal
 ];
 
+
 allCells.forEach(cell => {
     cell.addEventListener('click', () => {
         console.log(board);
@@ -25,8 +26,9 @@ allCells.forEach(cell => {
 });
 
 function checkWinners() {
-    for (let combi of possWins) {
-        const [a,b,c] = combi;
-
+    for (let possWin of possWins) {
+        let posVal1 = allCells[possWin[0]].innerHTML;
+        let posVal2 = allCells[possWin[1]].innerHTML;
+        let posVal3 = allCells[possWin[2]].innerHTML;
     }
 }
